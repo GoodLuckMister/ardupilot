@@ -36,7 +36,7 @@ local function do_action(cmd)
     end
 end
 
-local function run_manual_control()
+local function run_chase_control()
     local ok = vehicle:set_target_rate_and_throttle(
         roll_rate,
         pitch_rate,
@@ -59,7 +59,7 @@ local function update()
     end
 
     if chasing then
-        run_manual_control()
+        run_chase_control()
     end
 
     return update, 50
